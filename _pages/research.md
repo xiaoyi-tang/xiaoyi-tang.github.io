@@ -8,7 +8,8 @@ author_profile: true
 ### Working Paper
 
 **Priced Out of Safety? Insurance Reform, Residential Sorting, and Climate Gentrification**<br>
-Draft available upon request
+Writing Sample, *draft available upon request*<br>
+Presentations: [27th Annual CU Environmental and Resource Economics Workshop](https://www.colorado.edu/economics/schedule26), Harvard Graduate Student Workshop in Environmental Economics, Harvard Center for International Development Research Xchange Seminar, Harvard-MIT Economics Predoc Seminar, [2026 Harvard Financial Economics of Climate and Sustainability Reading Group](https://salatainstitute.harvard.edu/financial-economics-of-climate-and-sustainability/)
 
 <details class="abstract">
 <summary>Abstract</summary>
