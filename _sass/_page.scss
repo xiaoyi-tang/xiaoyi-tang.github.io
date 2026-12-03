@@ -401,29 +401,57 @@
 }
 
 /*
-   Collapsible abstracts
+   Collapsible paper panels (abstract, maps, photos)
    ========================================================================== */
 
-.abstract {
+.paper-links {
   margin-top: 0.5em;
+}
 
-  summary {
-    display: inline-block;
-    color: $link-color;
-    cursor: pointer;
-    list-style: none;
+.paper-toggle {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: $link-color;
+  cursor: pointer;
 
-    &::-webkit-details-marker {
-      display: none;
-    }
-
-    &:hover {
-      color: $link-color-hover;
-      text-decoration: underline;
-    }
+  &:hover,
+  &[aria-expanded="true"] {
+    color: $link-color-hover;
+    text-decoration: underline;
   }
+}
+
+.paper-panel {
+  margin: 0.75em 0 1em;
 
   p {
-    margin-top: 0.5em;
+    margin: 0;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}
+
+.paper-photos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5em;
+
+  &[hidden] {
+    display: none;
+  }
+
+  img {
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+  }
+
+  @media (max-width: 600px) {
+    grid-template-columns: 1fr;
   }
 }

@@ -11,14 +11,35 @@ author_profile: true
 Writing Sample, *draft available upon request*<br>
 Presentations: CU Environmental and Resource Economics Workshop, Harvard Graduate Student Workshop in Environmental Economics, Harvard Center for International Development Research Xchange Seminar, Harvard-MIT Economics Predoc Seminar, Harvard Financial Economics of Climate and Sustainability Reading Group
 
-<details class="abstract">
-<summary>Abstract</summary>
-<p>I study how flood insurance repricing affects housing markets and who bears flood risk. Using FEMA’s Risk Rating 2.0 reform as a quasi-experiment, I combine housing transactions and mortgage records to estimate effects on housing prices, housing demand, and buyer composition. I find that a one-standard-deviation increase in projected premium lowers housing prices by 1.4%. Higher-income buyers reduce purchases in risky neighborhoods more sharply, while Black buyers and credit-constrained buyers account for larger shares of purchases, suggesting unequal ability to avoid flood risk. Ongoing work examines implications for climate gentrification through a residential sorting model.</p>
-</details>
+<div class="paper-links">
+  <button type="button" class="paper-toggle" aria-expanded="false" aria-controls="rr2-abstract">Abstract</button> ·
+  <button type="button" class="paper-toggle" aria-expanded="false" aria-controls="rr2-maps">Maps</button> ·
+  <button type="button" class="paper-toggle" aria-expanded="false" aria-controls="rr2-photos">Photos (of my presentation)</button>
+</div>
+<div id="rr2-abstract" class="paper-panel" hidden>
+  <p>I study how flood insurance repricing affects housing markets and who bears flood risk. Using FEMA’s Risk Rating 2.0 reform as a quasi-experiment, I combine housing transactions and mortgage records to estimate effects on housing prices, housing demand, and buyer composition. I find that a one-standard-deviation increase in projected premium lowers housing prices by 1.4%. Higher-income buyers reduce purchases in risky neighborhoods more sharply, while Black buyers and credit-constrained buyers account for larger shares of purchases, suggesting unequal ability to avoid flood risk. Ongoing work examines implications for climate gentrification through a residential sorting model.</p>
+</div>
+<div id="rr2-maps" class="paper-panel" hidden>
+  <a href="/images/research/rr2-premium-map.png"><img src="/images/research/rr2-premium-map.png" alt="Map of projected Risk Rating 2.0 premium change by ZIP code" loading="lazy"></a>
+</div>
+<div id="rr2-photos" class="paper-panel paper-photos" hidden>
+  <a href="/images/research/presentation-1.jpg"><img src="/images/research/presentation-1.jpg" alt="Presenting at the Harvard CID Research Xchange Seminar" loading="lazy"></a>
+  <a href="/images/research/presentation-2.jpg"><img src="/images/research/presentation-2.jpg" alt="Presenting at the Harvard CID Research Xchange Seminar" loading="lazy"></a>
+  <a href="/images/research/presentation-3.jpg"><img src="/images/research/presentation-3.jpg" alt="Presenting the paper's title slide" loading="lazy"></a>
+</div>
 
 ### Work in Progress
 
 **Take a Deep Breath: Health Effects of Coal Phase-Out in Europe**<br>
 with [Wolfram Schlenker](https://wolfram-schlenker.info/) and [Héloïse de Gaulmyn](https://degaulmyn.github.io/)
 
-
+<script>
+  document.querySelectorAll(".paper-toggle").forEach(function (button) {
+    button.addEventListener("click", function () {
+      var panel = document.getElementById(button.getAttribute("aria-controls"));
+      var open = button.getAttribute("aria-expanded") === "true";
+      button.setAttribute("aria-expanded", String(!open));
+      panel.hidden = open;
+    });
+  });
+</script>
