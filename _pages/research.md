@@ -5,9 +5,16 @@ permalink: /research/
 author_profile: true
 ---
 
-### Working Papers
+### Working Paper
 
 **Priced Out of Safety? Insurance Reform, Residential Sorting, and Climate Gentrification**<br>
-Draft available soon
+Draft available upon request
+
+I study how flood insurance repricing affects housing markets and who bears flood risk. Using FEMA’s Risk Rating 2.0 reform as a quasi-experiment, I combine housing transactions and mortgage records to estimate effects on housing prices, housing demand, and buyer composition. I find that a one-standard-deviation increase in projected premium lowers housing prices by 1.4%. Higher-income buyers reduce purchases in risky neighborhoods more sharply, while Black buyers and credit-constrained buyers account for larger shares of purchases, suggesting unequal ability to avoid flood risk. Ongoing work examines implications for climate gentrification through a residential sorting model.
+
+### Work in Progress
+
+**Take a Deep Breath: Health Effects of Coal Phase-Out in Europe**<br>
+with [Wolfram Schlenker](https://wolfram-schlenker.info/) and [Héloïse de Gaulmyn](https://degaulmyn.github.io/)
 
 
