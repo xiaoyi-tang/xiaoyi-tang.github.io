@@ -9,7 +9,7 @@ author_profile: true
 
 **Priced Out of Safety? Insurance Reform, Residential Sorting, and Climate Gentrification**<br>
 Writing Sample, *draft available upon request*<br>
-Presentations: [27th Annual CU Environmental and Resource Economics Workshop](https://www.colorado.edu/economics/schedule26), Harvard Graduate Student Workshop in Environmental Economics, Harvard Center for International Development Research Xchange Seminar, Harvard-MIT Economics Predoc Seminar, [2026 Harvard Financial Economics of Climate and Sustainability Reading Group](https://salatainstitute.harvard.edu/financial-economics-of-climate-and-sustainability/)
+Presentations: CU Environmental and Resource Economics Workshop, Harvard Graduate Student Workshop in Environmental Economics, Harvard Center for International Development Research Xchange Seminar, Harvard-MIT Economics Predoc Seminar, Harvard Financial Economics of Climate and Sustainability Reading Group
 
 <details class="abstract">
 <summary>Abstract</summary>
