@@ -5,10 +5,9 @@ permalink: /research/
 author_profile: true
 ---
 
-### Work in progress
+### Working Papers
 
-Priced Out of Safety? Insurance Reform, Residential Sorting, and Climate Gentrification
-
-draft available soon
+**Priced Out of Safety? Insurance Reform, Residential Sorting, and Climate Gentrification**<br>
+Draft available soon
 
 
