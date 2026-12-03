@@ -399,3 +399,31 @@
   font-size: $type-size-6;
   text-transform: uppercase;
 }
+
+/*
+   Collapsible abstracts
+   ========================================================================== */
+
+.abstract {
+  margin-top: 0.5em;
+
+  summary {
+    display: inline-block;
+    color: $link-color;
+    cursor: pointer;
+    list-style: none;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &:hover {
+      color: $link-color-hover;
+      text-decoration: underline;
+    }
+  }
+
+  p {
+    margin-top: 0.5em;
+  }
+}
