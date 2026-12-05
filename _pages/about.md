@@ -1,6 +1,6 @@
 ---
 permalink: /
-excerpt: "About me"
+excerpt: "Predoctoral Research Fellow at Harvard. My research interests are environmental economics, public finance, and industrial organization."
 author_profile: true
 redirect_from: 
   - /about/
