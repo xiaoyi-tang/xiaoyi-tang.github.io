@@ -33,6 +33,13 @@ Presentations: CU Environmental and Resource Economics Workshop, Harvard Graduat
 **Take a Deep Breath: Health Effects of Coal Phase-Out in Europe**<br>
 with [Wolfram Schlenker](https://wolfram-schlenker.info/) and [Héloïse de Gaulmyn](https://degaulmyn.github.io/)
 
+### Senior Thesis
+
+**The Occupational ‘Sticky Trap’ of Digital Labor under Algorithm Control**<br>
+*published at the Journal of Shanghai University of Finance and Economics (special issue for college academic forum) in Chinese*<br>
+Outstanding Winner in [Challenge Cup Academic Competition in China](https://www.tiaozhanbei.net/)
+Presentations: Challenge Cup Academic Forum for Chinese College Students, Interdisciplinary Academic Forum for College Students (University of Chinese Academy of Social Sciences), [China 2023 Health & Aging Economics Summer Institute](https://www.ghd.pku.edu.cn/English/Education/enbdyl/enbdyl2023/index.htm)
+
 <script>
   document.querySelectorAll(".paper-toggle").forEach(function (button) {
     button.addEventListener("click", function () {
