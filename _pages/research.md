@@ -35,9 +35,9 @@ with [Wolfram Schlenker](https://wolfram-schlenker.info/) and [Héloïse de Gaul
 
 ### Senior Thesis
 
-**The Occupational ‘Sticky Trap’ of Digital Labor under Algorithm Control**<br>
-*published at the Journal of Shanghai University of Finance and Economics (special issue for college academic forum) in Chinese*<br>
-Outstanding Winner in [Challenge Cup Academic Competition in China](https://www.tiaozhanbei.net/)<br>
+**The Occupational ‘Sticky Trap’ of Digital Labor under Algorithm Control: Evidence from a Food Delivery Platform**<br>
+*<small>published at the Journal of Shanghai University of Finance and Economics (special issue for college academic forum) in Chinese</small>*<br>
+Outstanding Winner in 2023 [Challenge Cup Academic Competition in China](https://www.tiaozhanbei.net/)<br>
 Presentations: Challenge Cup Academic Forum for Chinese College Students, Interdisciplinary Academic Forum for College Students (University of Chinese Academy of Social Sciences), [China 2023 Health & Aging Economics Summer Institute](https://www.ghd.pku.edu.cn/English/Education/enbdyl/enbdyl2023/index.htm)
 
 <script>
