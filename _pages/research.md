@@ -33,6 +33,13 @@ Presentations: [CU Environmental and Resource Economics Workshop](https://www.co
 **Take a Deep Breath: Health Effects of Coal Phase-Out in Europe**<br>
 with [Wolfram Schlenker](https://wolfram-schlenker.info/) and [Héloïse de Gaulmyn](https://degaulmyn.github.io/)
 
+<div class="paper-links">
+  <button type="button" class="paper-toggle" aria-expanded="false" aria-controls="coal-abstract">Abstract</button>
+</div>
+<div id="coal-abstract" class="paper-panel" hidden>
+We examine the effects of coal-fired power plant closures on air pollution and mortality in Europe. Combining plant retirement data with satellite-based measures of fine particulate matter (PM2.5) and regional mortality data, we use a stacked difference-in-differences design to compare areas near closing plants with areas farther away. Preliminary results suggest declines in both pollution and mortality.
+</div>
+
 ### Senior Thesis
 
 **The Occupational ‘Sticky Trap’ of Digital Labor under Algorithm Control: Evidence from a Food Delivery Platform**<br>
