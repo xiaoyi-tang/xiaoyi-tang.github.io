@@ -30,15 +30,16 @@ Presentations: [CU Environmental and Resource Economics Workshop](https://www.co
 
 ### Work in Progress
 
-**Take a Deep Breath: Health Effects of Coal Phase-Out in Europe**<br>
+**Take a Deep Breath: Health Effects of Coal Phase-Out in Europe** · <button type="button" class="paper-toggle" aria-expanded="false" aria-controls="coal-abstract">Abstract</button><br>
 with [Wolfram Schlenker](https://wolfram-schlenker.info/) and [Héloïse de Gaulmyn](https://degaulmyn.github.io/)
 
-<div class="paper-links">
-  <button type="button" class="paper-toggle" aria-expanded="false" aria-controls="coal-abstract">Abstract</button>
-</div>
 <div id="coal-abstract" class="paper-panel" hidden>
 We examine the effects of coal-fired power plant closures on air pollution and mortality in Europe. Combining plant retirement data with satellite-based measures of fine particulate matter (PM2.5) and regional mortality data, we use a stacked difference-in-differences design to compare areas near closing plants with areas farther away. Preliminary results suggest declines in both pollution and mortality.
 </div>
+
+**Property-Tax Wedges and the Urban Fringe: Evidence from Parcel-Level Tax Records**<br>
+with [Charles Taylor](https://ca-taylor.com/)<br>
+*slides available upon request*
 
 ### Senior Thesis
 
